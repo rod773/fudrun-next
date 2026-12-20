@@ -3,17 +3,17 @@ import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://fudrun.vercel.app'),
-  title: 'FUD RUN · Klintoshi',
+    title: 'FUD RUN · Runner',
   description:
-    'Run through Crypto Twitter with Klintoshi. Dodge the FUD, stack BTC or ETH and survive the market cycle.',
+    'Run through Crypto Twitter. Dodge the FUD, stack BTC or ETH and survive the market cycle.',
   openGraph: {
-    title: 'FUD RUN · Klintoshi',
+  title: 'FUD RUN · Runner',
     description: 'Dodge the FUD. Keep the faith. Play today’s course and post your PnL.',
     url: 'https://fudrun.vercel.app/',
     siteName: 'FUD RUN',
     type: 'website',
     images: [
-      { url: '/play.jpg', width: 1200, height: 630, alt: 'Klintoshi in FUD RUN' },
+      { url: '/play.jpg', width: 1200, height: 630, alt: 'Runner in FUD RUN' },
     ],
   },
   twitter: {

@@ -20,7 +20,7 @@ export function TopBar() {
     <div id="bar">
       <div className="brand">
         <img src="/icon.svg" width="40" height="40" alt="" />
-        <span>KLINTOSHI</span>
+        <span>RUNNER</span>
         <small>#3776</small>
       </div>
       <div className="tools">

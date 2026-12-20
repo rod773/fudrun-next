@@ -52,7 +52,7 @@ export function PlayScene() {
     return () => window.removeEventListener('resize', resize)
   }, [])
 
-  // Menu hero: the reference's standing Klintoshi on a glowing ring platform
+  // Menu hero: the reference's standing runner on a glowing ring platform
   // (idle.js) — the body breathes from bodies.webp while the head tracks the
   // pointer. Layout mirrors Road.home() so the hero sits where it does on the
   // reference landing page.
@@ -163,7 +163,7 @@ export function PlayScene() {
   return (
     <>
       <canvas id="sky" ref={skyCanvasRef} aria-hidden="true" />
-      <canvas id="track" ref={trackCanvasRef} aria-label="Klintoshi's course" onTouchStart={handleTouchStart} />
+       <canvas id="track" ref={trackCanvasRef} aria-label="Runner's course" onTouchStart={handleTouchStart} />
       {scene === 'play' && <HUD />}
       {scene === 'play' && <PowerIndicator />}
     </>

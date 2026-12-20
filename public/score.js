@@ -138,7 +138,7 @@ const ScoreCard=(()=>{
   text=(info.day?'Daily run '+info.day+'\n':'')+'Survived '+format(info.meters)+' m of Crypto Twitter. Stacked '+format(info.sats)+' '+Art.unit().toLowerCase()+'.'+(info.loss?' HODL cost me '+format(info.loss)+'.':info.cleared?' Took profits.':'')+'\n\n'+info.line+'\n\nFUD RUN'
   if(location.protocol==='https:')text+='\n'+location.origin+'/'
   name='FUD-RUN-'+info.meters+'m-'+info.sats+Art.unit().toLowerCase()+'.png'
-  target.setAttribute('aria-label','Klintoshi #3776 · '+info.meters+' m · +'+info.sats+' '+Art.unit().toLowerCase()+' · '+local('Record','Best')+' '+info.best+' m')
+  target.setAttribute('aria-label','Runner #3776 · '+info.meters+' m · +'+info.sats+' '+Art.unit().toLowerCase()+' · '+local('Record','Best')+' '+info.best+' m')
   draw(target,info)
   await Promise.allSettled([portraits[info.face].decode(),document.fonts.ready])
   if(!portraits[info.face].naturalWidth)info.face=0

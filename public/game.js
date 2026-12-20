@@ -107,7 +107,7 @@ function syncLang(){
  document.documentElement.lang=lang
  $('lang').textContent=lang.toUpperCase()
  label($('lang'),tr('Passer en anglais','Switch to French'))
- $('track').setAttribute('aria-label',tr('Parcours de Klintoshi','Klintoshi’s course'))
+  $('track').setAttribute('aria-label',tr('Parcours du Runner','Runner’s course'))
  label($('full'),tr('Plein écran','Fullscreen'));label($('close'),tr('Fermer','Close'))
  label($('help'),tr(...T.help));$('record').textContent=units(best)
  for(let el of document.querySelectorAll('[data-t]'))el.textContent=tr(...T[el.dataset.t]).replace('UNIT',Art.unit().toLowerCase())

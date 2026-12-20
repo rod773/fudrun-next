@@ -1,7 +1,7 @@
 /**
  * TypeScript port of the reference's idle.js — the landing-page hero.
  *
- * Klintoshi stands on a glowing ring platform while the body breathes
+ * The runner stands on a glowing ring platform while the body breathes
  * through `bodies.webp` (8×4 grid of 384×688 frames stepped at 9 fps) and
  * the head — `faces.webp`, a 17×7 grid of 224×206 — turns to follow the
  * pointer. The platform is drawn with a 1/.194 vertical squash so its rings

@@ -1,5 +1,5 @@
 /**
- * Draws the player avatar (Klintoshi) procedurally on canvas.
+ * Draws the player avatar (Runner) procedurally on canvas.
  */
 
 export function drawRunner(
