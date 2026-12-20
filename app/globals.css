@@ -1,0 +1,125 @@
+/*
+ * All visual styling comes from /public/game.css (the reference site's
+ * stylesheet, linked in app/layout.tsx). Only Tailwind's utility layer is
+ * kept here — the preflight/base reset is intentionally NOT included so it
+ * never overrides the game styles.
+ */
+@tailwind utilities;
+
+/* Front page entrance animations — mirrors the reference site's intro sequence. */
+@keyframes wordmarkIn {
+  from { opacity: 0; transform: scale(0.92) translateY(12px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes taglineIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes buttonIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes creditIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+#wordmark {
+  animation: wordmarkIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0.05s;
+}
+.tagline {
+  animation: taglineIn 0.6s ease-out both;
+  animation-delay: 0.25s;
+}
+.chooseRow {
+  animation: buttonIn 0.5s ease-out both;
+  animation-delay: 0.4s;
+}
+.playrow {
+  animation: buttonIn 0.5s ease-out both;
+  animation-delay: 0.55s;
+}
+#intro .credit {
+  animation: creditIn 0.5s ease-out both;
+  animation-delay: 0.7s;
+}
+#intro .controls {
+  animation: creditIn 0.5s ease-out both;
+  animation-delay: 0.85s;
+}
+
+#playArt {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%) scale(0.85);
+  width: clamp(200px, 28vw, 420px);
+  height: auto;
+  opacity: 0.6;
+  filter: drop-shadow(0 20px 40px #0003);
+  animation: playArtFloat 6s ease-in-out infinite;
+  animation-delay: 1s;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes playArtFloat {
+  0%, 100% { transform: translateY(-50%) scale(0.85) translateY(0); }
+  50% { transform: translateY(-50%) scale(0.85) translateY(-12px); }
+}
+
+/* Alley intro video (plays before each run, like the reference site). */
+#alley {
+  position: absolute;
+  inset: 0;
+  background: #08060a;
+  z-index: 7;
+  overflow: hidden;
+  touch-action: none;
+}
+#walk, #street {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 59% center;
+  pointer-events: none;
+}
+#alley::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, #000 0 4%, #0000 4.2% 66%, #0004 95.8%, #000 96%);
+}
+#line {
+  position: absolute;
+  bottom: 16%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 1;
+  font: 700 min(6.35vw, 6.1vh) Arial, sans-serif;
+  color: #fff;
+  text-shadow: 0 0.05em 0.05em #171521, 0 0.08em 0.23em #120909;
+  -webkit-text-stroke: 0.08em #23180f;
+  paint-order: stroke fill;
+  white-space: nowrap;
+}
+#skipWalk {
+  position: absolute;
+  right: max(3vw, env(safe-area-inset-right));
+  top: max(6vh, env(safe-area-inset-top));
+  min-height: 40px;
+  z-index: 2;
+  background: #160e0b85;
+  border: 1px solid #fff7;
+  border-radius: 24px;
+  color: white;
+  padding: 0 19px;
+  font: 700 14px Grotesk, sans-serif;
+  cursor: pointer;
+}
+#skipWalk:active { transform: scale(0.95); }

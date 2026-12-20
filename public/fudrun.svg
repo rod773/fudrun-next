@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574 423">
+<defs>
+ <linearGradient id="snow" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".65" stop-color="#fffdf5"/><stop offset="1" stop-color="#d8e4ff"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff36d"/><stop offset=".31" stop-color="#ffce2e"/><stop offset="1" stop-color="#ff701b"/></linearGradient>
+ <g id="top" fill-rule="evenodd">
+  <path d="M0 0H137V46H57V70H121V112H57V176H0V59L26 55 0 54Z"/>
+  <path d="M146 0H201V126L207 132H229L235 126V0H290V145L260 176H175L146 147Z"/>
+  <path d="M302 0H416L448 32V144L416 176H302ZM358 45V131H382L392 121V55L382 45Z"/>
+ </g>
+ <g id="low" fill-rule="evenodd">
+  <path d="M0 0H118L143 25V91L117 115 149 176H87L60 121H55V176H0V158L36 155 0 153ZM55 42V80H81L88 72V49L81 42Z"/>
+  <path d="M153 0H208V125L215 132H235L242 125V0H296V145L266 176H182L153 147Z"/>
+  <path d="M308 0H363L405 85 401 0H453V176H399L357 91 360 176H308Z"/>
+ </g>
+</defs>
+<g transform="matrix(1 -.045 -.19 1 94 32)" stroke-linejoin="round">
+ <g stroke="#0a0824" stroke-width="15" fill="#0a0824"><use href="#top" y="13"/><use href="#low" y="198"/></g>
+ <use href="#top" y="11" fill="#484887" stroke="#171141" stroke-width="4"/>
+ <use href="#top" y="5" fill="#8191c6"/>
+ <use href="#top" fill="url(#snow)" stroke="#fff" stroke-width="2"/>
+ <use href="#low" y="197" fill="#9e2536" stroke="#341126" stroke-width="4"/>
+ <use href="#low" y="191" fill="#ed421c"/>
+ <use href="#low" y="185" fill="url(#gold)" stroke="#ffca39" stroke-width="2"/>
+ <path fill="#fff" d="M-72 16L8 12V19H-72ZM-39 30L5 26V32H-39ZM-55 96L7 90V98ZM-33 111L6 108V112Z"/>
+ <path fill="#ffcf38" d="M-43 224L10 219V226H-43ZM-26 237L12 234V238Z"/>
+ <path fill="#ff8c22" d="M-36 321L8 317V322H-36ZM439 334H494L439 339Z"/>
+ <path stroke="#fff6a9" fill="none" stroke-width="2.5" d="M2 187H116L136 207M155 187H206M244 187H294M310 187H361M403 187H451"/>
+ <path fill="#0d0928" d="M-7 138H38L-7 143Z M-2 273H22L-2 277Z M456 67H422L456 65Z M462 316H424L461 311Z"/>
+ <path fill="white" d="M445 1l-3-25-4 25-27 4 27 2 4 18 3-18 22-4z"/>
+</g>
+</svg>
